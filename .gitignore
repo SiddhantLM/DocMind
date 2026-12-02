@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+.python/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+coverage/
+backend/storage/documents/*
+backend/storage/chroma/*
+!backend/storage/**/.gitkeep
